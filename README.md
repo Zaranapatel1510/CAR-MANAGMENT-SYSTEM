@@ -23,7 +23,8 @@ Aa ek complete Parking Management System chhe jema **Admin** ane **User** banne 
 * **Database:** local storage
 
 ## 📸 Screenshots
-*(Ahiya tamara project na login ane dashboard na screenshots muki shako chho)*
+<img width="2080" height="1212" alt="image" src="https://github.com/user-attachments/assets/1f9dd607-1bf0-4c99-8fe2-dd7a4a6cda68" />
+
 
 ## 🚀 How to Run?
 1. Clone the repository:
