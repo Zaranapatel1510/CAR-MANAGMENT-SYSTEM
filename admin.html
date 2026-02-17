@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+
+<body>
+  <div class="header-bar">
+    <h2 class="welcome-text" id="welcome">Welcome , Zarana Patel</h2>
+
+    <button onclick="logout()" class="logout-btn">Logout</button>
+  </div>
+
+
+
+  <!-- Top Stats Boxes -->
+  <div class="stat-boxes-row">
+    <div class="stat-box">
+      <h2 id="total-slots">10</h2>
+      <p>Total Slots</p>
+    </div>
+    <div class="stat-box">
+      <h2 id="occupied-slots">1</h2>
+      <p>Occupied Slots</p>
+    </div>
+    <div class="stat-box">
+      <h2 id="available-percent">90%</h2>
+      <p>Availability</p>
+    </div>
+    <div class="stat-box">
+      <h2 id="payments">₹100</h2>
+      <p>Payments</p>
+    </div>
+    <!-- New Time Slot Box -->
+    <div class="stat-box">
+      <h2>2 Hours</h2>
+      <p>Time Slot</p>
+    </div>
+  </div>
+
+
+  <!-- Tables Row -->
+  <div class="table-container">
+    <!-- User Booking Details -->
+    <div class="table-box">
+      <h3>User Booking Details</h3>
+      <table id="userTable">
+        <thead>
+          <tr>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Mobile</th>
+            <th>Password</th>
+            <th>Date</th>
+            <th>Login Time</th>
+            <th>Booked Slots</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <!-- Slot Details -->
+    <div class="table-box">
+      <h3>Slot Details</h3>
+      <table id="slotTable">
+        <thead>
+          <tr>
+            <th>Slot #</th>
+            <th>Status</th>
+            <th>Booked By</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+
+
+  <script src="admin.js"></script>
+
+
+</body>
+
+</html>

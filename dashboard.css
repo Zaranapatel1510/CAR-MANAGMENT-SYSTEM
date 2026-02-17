@@ -1,0 +1,236 @@
+/* General Body */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+/* Header Section */
+.header {
+  padding: 20px 10px 0;
+}
+
+/* 
+.header h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #000;
+} */
+
+.header h3 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+/* Main Container for Grid */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Parking Slot Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 100px;
+  justify-content: center;
+}
+
+/* Individual Slot Styling */
+/* .slot {
+  width: 100px;
+  height: 180px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  font-weight: bold;
+  color: #222;
+  transition: all 0.3s ease;
+  transform: rotate(45deg);
+  margin: auto;
+} */
+
+/* .available {
+  background-color: #c7f9cc;
+  border: 2px solid #dbf5cf;
+}
+
+.occupied {
+  background-color: #ffadad;
+  border: 2px solid #d00000;
+} */
+
+.slot:hover {
+  transform: rotate(45deg) scale(1.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer: Legend + Logout */
+.footer {
+  margin-top: 30px;
+  padding: 20px;
+}
+
+/* Legend Box */
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.box {
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+  border: 2px solid #222;
+  margin-right: 5px;
+}
+
+/* Logout Button */
+.logout-bar {
+  text-align: center;
+}
+
+.logout-bar button {
+  padding: 20px 40px;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.logout-bar button:hover {
+  background-color: #cc0000;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+  background: rgba(255, 255, 255, 0.95);
+  margin: 10% auto;
+  padding: 25px;
+  width: 320px;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.modal-content h3 {
+  margin-top: 0;
+  font-weight: bold;
+}
+
+.modal-content p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.modal-content span {
+  font-weight: bold;
+}
+
+.modal-content button {
+  margin: 10px 5px 0 0;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.modal-content button:first-of-type {
+  background-color: #388e3c;
+  color: white;
+}
+
+.modal-content button:first-of-type:hover {
+  background-color: #81ac82;
+}
+
+.modal-content button:last-of-type {
+  background-color: #f44336;
+  color: white;
+}
+
+.modal-content button:last-of-type:hover {
+  background-color: #c62828;
+}
+
+.slot {
+  width: 100px;
+  height: 180px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  /* background-color: #ffb3b3; Example background for visibility */
+  transform: rotate(45deg);
+  position: relative;
+  margin: 10px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.slot-icon {
+  width: 80px;
+  height: 120px;
+  transform: rotate(5deg);
+  /* Counter rotate to look upright */
+  z-index: 2;
+  pointer-events: none;
+}
+
+.slot-label {
+  margin-top: 8px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #000;
+  transform: rotate(-45deg);
+  /* Counter rotate for readable label */
+  z-index: 2;
+}
+
+.available {
+  background-color: #92e49aa6;
+  border: 2px solid #a9e78de8;
+}
+
+.occupied {
+  background-color: #ffadad;
+  border: 2px solid #d00000;
+}
+
+.welcome-banner {
+  background-color: black;
+  color: white;
+  padding: 30px 600px;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  width: fit-content;
+  margin: 0 auto 10px auto;
+}

@@ -1,0 +1,94 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>User Dashboard</title>
+  <style>
+    body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.parking-lot {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.slot {
+  padding: 30px;
+  border: 2px solid #444;
+  background-color: lightgreen;
+  cursor: pointer;
+}
+
+.slot.reserved {
+  background-color: lightcoral;
+  pointer-events: none;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 30%;
+  left: 40%;
+  background-color: #fff;
+  border: 2px solid #888;
+  padding: 20px;
+  z-index: 10;
+}
+
+  </style>
+</head>
+<body>
+  <h2>Welcome, User!</h2>
+  <div class="parking-lot">
+    <!-- 9 slots -->
+    <div class="slot" onclick="reserveSlot(this)">1</div>
+    <div class="slot" onclick="reserveSlot(this)">2</div>
+    <div class="slot" onclick="reserveSlot(this)">3</div>
+    <div class="slot" onclick="reserveSlot(this)">4</div>
+    <div class="slot" onclick="reserveSlot(this)">5</div>
+    <div class="slot" onclick="reserveSlot(this)">6</div>
+    <div class="slot" onclick="reserveSlot(this)">7</div>
+    <div class="slot" onclick="reserveSlot(this)">8</div>
+    <div class="slot" onclick="reserveSlot(this)">9</div>
+  </div>
+
+  <div id="confirmationBox" class="modal">
+    <div class="modal-content">
+      <p id="slotDetails"></p>
+      <button onclick="confirmSlot()">Yes, Book It</button>
+      <button onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+
+<script>let selectedSlot = null;
+
+function reserveSlot(el) {
+  if (el.classList.contains("reserved")) {
+    alert("This spot is already occupied.");
+    return;
+  }
+
+  selectedSlot = el;
+  const dateTime = new Date().toLocaleString();
+  document.getElementById("slotDetails").innerText =
+    `Slot ${el.innerText}\nName: User Name\nEmail: user@email.com\nDate & Time: ${dateTime}`;
+  document.getElementById("confirmationBox").style.display = "block";
+}
+
+function confirmSlot() {
+  selectedSlot.classList.add("reserved");
+  closeModal();
+}
+
+function closeModal() {
+  document.getElementById("confirmationBox").style.display = "none";
+}
+</script>
+</body>
+</html> -->

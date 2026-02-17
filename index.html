@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | Mercedes-Benz</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://kit.fontawesome.com/427a2b99ec.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="background">
+        <div class="overlay">
+        <div class="content">
+            <div class="left">
+                <div class="logo"><img src="11.png" alt="Mercedes Logo" /></div>
+                <div class="car-text">
+                    <h2>P O R S C H E </h2>
+                    <p>Study of an ultra-stylish luxury-class coupé.</p>
+                </div>
+            </div>
+            <div class="right">
+                <div class="form-box">
+                    <div class="toggle">
+                        <span id="signupTab" class="active">Sign up</span>
+                        <span id="signinTab">Sign in</span>
+                    </div>
+                    <form id="registerForm" onsubmit="handleRegister(event)">
+                        <input type="text" id="name" placeholder="Full Name" onblur="validateName()" />
+                        <div id="nameError" class="error-message"></div>
+
+                        <input type="email" id="email" placeholder="Email" onblur="validateEmail()" />
+                        <div id="emailError" class="error-message"></div>
+
+                        <input type="tel" id="phone" placeholder="Mobile Number" onblur="validatePhone()" />
+                        <div id="phoneError" class="error-message"></div>
+
+                        <input type="password" id="password" placeholder="Password" onblur="validatePassword()" />
+                        <div id="passwordError" class="error-message"></div>
+
+                        <select id="role">
+                            <option value="">-- Choose Role --</option>
+                            <option value="user">User</option>
+                            <option value="admin">Admin</option>
+                        </select>
+                        <div id="roleError" class="error-message"></div>
+
+                        <div class="terms">
+                            <label>
+                                <input type="checkbox" id="terms" />
+                                <span style="color: white ;">I agree to the <a href="#" style="color: aqua;">Terms &
+                                        Conditions</a></span>
+                            </label>
+                        </div>
+                        <div id="termsError" class="error-message"></div>
+
+                        <button type="submit">Register</button>
+                        <div class="social-icons">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <p class="switch-link">
+                            Already have an account? <a href="#" id="switchToSignin">Sign in</a>
+                        </p>
+
+                    </form>
+
+
+
+
+                    <form id="signinForm" class="hidden">
+                        <input type="email" id="loginEmail" placeholder="Email" />
+                        <div id="loginEmailError" class="error-message"></div>
+
+                        <input type="password" id="loginPassword" placeholder="Password" />
+                        <div id="loginPasswordError" class="error-message"></div>
+
+                        <div class="forget-password" style="text-align: right; margin-top: -8px; margin-bottom: 10px;">
+                            <a href="forget.html" style="color: aqua; font-size: 14px;">Forgot Password?</a>
+                        </div>
+
+                        <button type="submit">Login</button>
+                        <p class="switch-link" style="text-align: center; margin-top: 20px;">
+                            Don’t have an account? <a href="#" id="switchToSignup">Sign up</a>
+                        </p>
+
+                    </form>
+
+                   
+
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

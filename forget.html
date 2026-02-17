@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reset Password | Porsche</title>
+    <link rel="stylesheet" href="forget.css" />
+</head>
+
+<body>
+    <div class="logo-section">
+        <img src="15.png" alt="Porsche Logo" />
+        <h2>P O R S C H E</h2>
+        <p>Study of an ultra-stylish luxury-class coupé.</p>
+    </div>
+
+    <div class="form-container">
+        <div class="form-box">
+            <h2>RESENT PASSWORD</h2>
+            <form onsubmit="recoverPassword(); return false;">
+                <input type="email" id="fp-email" placeholder="Email">
+                <span id="fp-email-error" class="input-error"></span>
+
+                <input type="password" id="new-password" placeholder="New Password">
+                <span id="fp-new-password-error" class="input-error"></span>
+
+                <input type="password" id="confirm-password" placeholder="Confirm Password">
+                <span id="fp-confirm-password-error" class="input-error"></span>
+
+                <button type="submit">Update Password</button>
+            </form>
+            <a href="index.html" class="back-link" >Back to Login</a>
+
+        </div>
+    </div>
+
+    <script src="forget.js"></script>
+</body>
+
+</html>
